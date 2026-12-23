@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>賽事護照 RacePass 隱私政策</title>
+<meta name="description" content="賽事護照 RacePass 隱私政策：紀錄只存本機、Apple 健康只讀不傳出、AdMob 與 ATT 說明。">
+<style>
+  :root{
+    --bg:#f7f4ec; --card:#ffffff; --ink:#173f3a; --body:#3d4a47;
+    --muted:#6b7a76; --teal:#07333d; --teal2:#0b5563; --coral:#e86a4e;
+    --gold:#c49a3a; --line:#e4ded0; --chip:#e7efe9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.8}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+  .kicker{letter-spacing:.22em;font-size:.78rem;color:var(--muted);margin:0 0 6px}
+  h1{color:var(--ink);font-size:1.9rem;line-height:1.35;margin:0 0 10px}
+  .lead{margin:0 0 22px}
+  .hero{background:linear-gradient(135deg,var(--teal),var(--teal2));color:#eef6f4;
+    border-radius:20px;padding:26px 24px;margin-bottom:22px;
+    box-shadow:0 10px 28px rgba(7,51,61,.18);border:1px solid rgba(196,154,58,.55)}
+  .hero .kicker{color:#bcd6d2}
+  .hero h1{color:#ffffff}
+  .hero .lead{color:#dcebe8;margin-bottom:0}
+  .chip{display:inline-block;background:var(--chip);color:var(--ink);
+    border-radius:999px;padding:2px 12px;font-size:.82rem;margin-bottom:12px}
+  .hero .chip{background:rgba(255,255,255,.14);color:#ffe9b8}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:22px 24px;margin-bottom:16px;box-shadow:0 4px 16px rgba(23,63,58,.05)}
+  h2{color:var(--ink);font-size:1.2rem;margin:0 0 12px}
+  p{margin:0 0 10px}
+  p:last-child{margin-bottom:0}
+  a{color:var(--teal2);text-decoration-color:rgba(11,85,99,.4)}
+  .todo{background:#fdf3e3;border:1px dashed var(--gold);border-radius:12px;
+    padding:12px 16px;color:#6d5518}
+  footer{margin-top:28px;color:var(--muted);font-size:.92rem;
+    display:flex;gap:18px;flex-wrap:wrap}
+  @media (max-width:560px){h1{font-size:1.55rem}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">RACEPASS PRIVACY</p>
+    <span class="chip">耐力賽事</span>
+    <h1>賽事護照 RacePass 隱私政策</h1>
+    <p class="lead">生效日期：2026 年 12 月 22 日。你的紀錄只存在你的裝置上，不需註冊帳號。</p>
+  </header>
+
+  <section class="card">
+    <h2>資料只存本機</h2>
+    <p>賽事護照 RacePass 不需註冊帳號。你的追蹤賽事、完賽成績、練習紀錄、匯入的路線座標、獎牌照片與設定，全部只存放在你的裝置上，不會上傳到我們的伺服器（我們沒有伺服器）。刪除 App 即刪除這些資料。</p>
+  </section>
+
+  <section class="card">
+    <h2>Apple 健康資料（HealthKit）</h2>
+    <p>當你主動使用「從 Apple 健康匯入」時，App 會在你授權後讀取跑步、自行車、游泳與三鐵的運動紀錄與路線，綁定到你的賽事護照。這些資料只存放在你的裝置上，不上傳、不分享、不作廣告用途。你可隨時在 iOS「設定 → 隱私權與安全性 → 健康」撤銷授權，拒絕授權不影響其他功能。</p>
+    <p>匯入 GPX 檔案同理：檔案在本機解析，座標只存放在你的裝置上。</p>
+  </section>
+
+  <section class="card">
+    <h2>相機與相簿</h2>
+    <p>相機與相簿僅在你拍攝或選擇獎牌／完賽照片、或將圖卡存入相簿時使用。照片只存放在你的裝置上；只有當你主動使用分享功能時，圖卡才會傳送到你選擇的 App。</p>
+  </section>
+
+  <section class="card">
+    <h2>廣告（Google AdMob）、IDFA 與 ATT</h2>
+    <p>免費版顯示由 Google AdMob 提供的橫幅廣告。Google Mobile Ads SDK 可能收集裝置識別碼（在你允許 App 追蹤時包含廣告識別碼 IDFA）、廣告互動資料、由 IP 位址推估的大約位置，以及當機與效能診斷資料，用於提供與衡量廣告、分析與防詐。詳見 Google 的隱私政策與資料揭露說明。購買 VIP 後不再顯示廣告。</p>
+    <p>App 會透過 iOS 的 App Tracking Transparency（ATT）徵求你的同意；拒絕後仍可正常使用全部功能，廣告改為非個人化。你可隨時在 iOS「設定 → 隱私權與安全性 → 追蹤」變更選擇。</p>
+  </section>
+
+  <section class="card">
+    <h2>賽事資料更新（遠端 JSON）</h2>
+    <p>App 會從公開的 GitHub Pages 網址下載最新賽事清單（JSON 檔案）。此連線只下載公開賽事資料，不回傳你的個人資料；GitHub 可能依其隱私政策記錄標準伺服器紀錄（如 IP 位址）。</p>
+  </section>
+
+  <section class="card">
+    <h2>內購</h2>
+    <p>VIP 一次買斷由 Apple App Store 處理付款，我們不會取得你的付款資訊。</p>
+  </section>
+
+  <section class="card">
+    <h2>兒童</h2>
+    <p>本 App 並非以兒童為對象設計，亦不主動收集兒童資料。</p>
+  </section>
+
+  <section class="card">
+    <h2>政策變更與聯絡</h2>
+    <p>政策若有變更，將更新本頁與生效日期。隱私有任何問題，歡迎來信聯絡。</p>
+    <!-- 待換：把下方佔位換成正式回饋信箱（兩處都要換） -->
+    <p class="todo">聯絡信箱：<a href="mailto:__FEEDBACK_EMAIL__">__FEEDBACK_EMAIL__</a>（待換上正式信箱）</p>
+  </section>
+
+  <footer>
+    <a href="racepass-support.html">支援與常見問題</a>
+    <a href="./">WeiChung Li Games 首頁</a>
+  </footer>
+
+</div>
+</body>
+</html>
